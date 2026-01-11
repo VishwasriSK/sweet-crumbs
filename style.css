@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    background-color:#3e2723;
+    color: white;
+    padding: 30px;
+    
+    display:flex;
+    font-size: 20px;
+}
+nav a {
+  color: grey;
+  text-decoration: none;
+  margin: 0 5px;
+}
+nav a:hover {
+  color: white;
+}
+
+
+ul,li,h1{
+    display:inline;
+}
+
+ul{
+    margin-left:68%;
+}
+
+li{
+    color: grey;
+    cursor: pointer;
+}
+li:hover{
+    color: white;
+}
+
+.search-section {
+    text-align: center;
+    padding:30px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.search-container {
+    display: inline-flex;
+    border: 3px solid #bcaaa4;
+    border-radius: 30px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.search-container input {
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    width: 250px;
+    font-size: 16px;
+}
+
+.search-container button {
+    padding: 10px 20px;
+    background-color: #6d4c41;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.search-container button:hover {
+    background-color: #5d4037;
+}
+
+.products {
+    display: grid;
+    display: center;
+    grid-template-columns: repeat(4, 1fr); /* 3 columns */
+    gap: 10px;
+    padding: 40px;
+    justify-content: center; 
+    margin-left: 50px;
+    
+}
+
+.product-card {
+    background: #f5f5f5;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 30px;
+    text-align: center;
+    width: 220px;
+    margin-bottom: 40px;
+}
+
+.product-card img {
+    border-radius: 50%;
+    margin-bottom: 16px;
+}
+.like{
+    background-color: #6d4c41;
+    color: white;
+    padding:50px;
+    text-align: center;
+    font-size: 19px;
+}
+
+.contact{
+    background-color: beige;
+    padding: 40px;
+    text-align: center;
+}
+
+nav.aboutus {
+    text-align: center;
+    padding-left: 43%;
+}
+.about-image{
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    margin-top: 60px;
+    padding-left: 35%;
+}
+
+.about{
+    padding: 20px;
+    text-align: center;
+    font-size: 18px;
+    color: #3e2723;
+    margin-top: 20px;
+}
+nav.contactus {
+    text-align: center;
+    padding-left: 43%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    margin: 30px;
+}
+
+.contactt{
+    font-size: 20px;
+}
+
+.contact-info{
+    margin-top: 20px;
+    font-size: 18px;
+    color: white;
+    text-align: center;
+    background-color:  #6d4c41;
+    padding: 50px;
+}
